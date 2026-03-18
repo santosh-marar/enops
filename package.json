@@ -10,13 +10,14 @@
     "typecheck": "turbo typecheck"
   },
   "devDependencies": {
-    "@workspace/eslint-config": "workspace:*",
-    "@workspace/typescript-config": "workspace:*",
+    "@enops/eslint-config": "workspace:*",
+    "@enops/typescript-config": "workspace:*",
     "prettier": "^3.8.1",
     "prettier-plugin-tailwindcss": "^0.7.2",
     "turbo": "^2.8.17",
     "typescript": "5.9.3"
   },
+  "packageManager": "bun@1.3.11",
   "engines": {
     "node": ">=20"
   },
